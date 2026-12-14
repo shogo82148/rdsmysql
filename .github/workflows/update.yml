@@ -24,4 +24,4 @@ jobs:
         run: go generate ./...
 
       - name: Commit and Push Changes
-        uses: shogo82148/actions-commit-and-create-pr@v1.1.4
+        uses: shogo82148/actions-commit-and-create-pr@v1.2.0
